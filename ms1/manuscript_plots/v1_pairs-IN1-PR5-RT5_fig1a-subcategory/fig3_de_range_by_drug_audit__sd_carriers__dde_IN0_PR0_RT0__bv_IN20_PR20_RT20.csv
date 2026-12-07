@@ -1,0 +1,28 @@
+protein,drug,DRMs used,DRMs lost in reduction,reduced pairs,dropped: fewer than 20 backgrounds,dropped: ddE < 0.0,kept
+IN,bictegravir,13,2,38,36,0,2
+IN,cabotegravir,19,5,110,107,0,3
+IN,dolutegravir,15,4,59,57,0,2
+IN,elvitegravir,22,4,142,140,0,2
+IN,raltegravir,26,5,142,138,0,4
+PR,atazanavir,44,3,286,138,38,110
+PR,darunavir,16,3,52,19,7,26
+PR,fosamprenavir,30,3,143,48,28,67
+PR,indinavir,31,2,160,59,27,74
+PR,lopinavir,36,3,242,89,39,114
+PR,nelfinavir,18,2,59,31,8,20
+PR,saquinavir,32,2,83,31,13,39
+PR,tipranavir,27,2,129,44,13,72
+RT,zidovudine,31,0,79,16,16,47
+RT,stavudine,34,0,121,47,24,50
+RT,didanosine,5,0,6,5,1,0
+RT,abacavir,8,0,23,13,3,7
+RT,emtricitabine/lamivudine,5,0,6,4,1,1
+RT,tenofovir,10,0,9,7,1,1
+RT,TAMs,25,0,46,7,16,23
+RT,69 insertion complex,27,1,69,9,24,36
+RT,151 complex,10,0,24,9,1,14
+RT,doravirine,17,9,46,34,3,9
+RT,efavirenz,32,2,193,132,27,34
+RT,etravirine,32,3,175,117,9,49
+RT,nevirapine,31,2,173,118,23,32
+RT,rilpivirine,24,8,108,85,6,17

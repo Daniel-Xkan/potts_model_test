@@ -1,0 +1,28 @@
+protein,drug,DRMs at the drug's positions,DRMs lost in reduction,reduced mutations,dropped: fewer than 13 carriers,kept,dropped: fewer than 58 carriers,dropped: fewer than 192 carriers
+IN,bictegravir,12,2,10,4.0,6,,
+IN,cabotegravir,21,5,16,7.0,9,,
+IN,dolutegravir,16,4,12,4.0,8,,
+IN,elvitegravir,22,4,18,8.0,10,,
+IN,raltegravir,23,5,18,5.0,13,,
+PR,atazanavir,28,3,25,,22,3.0,
+PR,darunavir,14,3,11,,11,0.0,
+PR,fosamprenavir,21,3,18,,17,1.0,
+PR,indinavir,21,2,19,,17,2.0,
+PR,lopinavir,26,3,23,,21,2.0,
+PR,nelfinavir,14,2,12,,10,2.0,
+PR,saquinavir,16,2,14,,13,1.0,
+PR,tipranavir,19,2,17,,15,2.0,
+RT,zidovudine,14,0,14,,12,,2.0
+RT,stavudine,17,0,17,,13,,4.0
+RT,didanosine,5,0,5,,3,,2.0
+RT,abacavir,8,0,8,,6,,2.0
+RT,emtricitabine/lamivudine,5,0,5,,3,,2.0
+RT,tenofovir,6,0,6,,3,,3.0
+RT,TAMs,11,0,11,,10,,1.0
+RT,69 insertion complex,14,1,13,,12,,1.0
+RT,151 complex,8,0,8,,7,,1.0
+RT,doravirine,20,9,11,,7,,4.0
+RT,efavirenz,23,2,21,,14,,7.0
+RT,etravirine,23,3,20,,13,,7.0
+RT,nevirapine,22,2,20,,13,,7.0
+RT,rilpivirine,24,8,16,,9,,7.0

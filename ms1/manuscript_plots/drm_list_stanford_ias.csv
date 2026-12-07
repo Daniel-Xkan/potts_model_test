@@ -1,0 +1,243 @@
+protein,drug class,position,wildtype,mutant,mutation,ias_class,ias_major_any_drug,repo_primary_accessory,in_stanford,in_IAS_USA,in_elife,n_sources,IAS_drugs,n_IAS_drugs,alignment consensus,consensus matches wildtype,count in MSA,percent of MSA,in modelled range,representable in reduced alphabet,reduced mutation,ias_major_all_drugs,ias_n_drugs_major,ias_drugs_major,ias_drugs_minor
+IN,INSTI,51,H,Y,H51Y,,,primary,1,0,0,1,,0,H,1,0.0,0.0,1,1,B51D,,,,
+IN,INSTI,66,T,A,T66A,minor,0,primary,1,1,0,2,elvitegravir,1,T,1,1.0,0.081967213114754,1,1,D66B,0,0,,elvitegravir
+IN,INSTI,66,T,I,T66I,major,1,primary,1,1,0,2,elvitegravir,1,T,1,2.0,0.1639344262295081,1,1,D66C,1,1,elvitegravir,
+IN,INSTI,66,T,K,T66K,minor,0,primary,1,1,0,2,cabotegravir; elvitegravir,2,T,1,1.0,0.081967213114754,1,1,D66A,0,0,,cabotegravir; elvitegravir
+IN,INSTI,74,L,F,L74F,,,accessory,1,0,0,1,,0,L,1,0.0,0.0,1,0,,,,,
+IN,INSTI,74,L,I,L74I,major,1,accessory,0,1,1,1,cabotegravir,1,L,1,52.0,4.262295081967213,1,1,A74C,1,1,cabotegravir,
+IN,INSTI,74,L,M,L74M,minor,0,accessory,1,1,1,2,raltegravir,1,L,1,49.0,4.016393442622951,1,1,A74B,0,0,,raltegravir
+IN,INSTI,75,V,A,V75A,,,accessory,1,0,0,1,,0,V,1,0.0,0.0,1,1,C75A,,,,
+IN,INSTI,92,E,G,E92G,minor,0,primary,1,1,0,2,elvitegravir,1,E,1,2.0,0.1639344262295081,1,1,A92C,0,0,,elvitegravir
+IN,INSTI,92,E,Q,E92Q,major for some drugs,1,primary,1,1,1,2,elvitegravir; raltegravir,2,E,1,38.0,3.114754098360656,1,1,A92C,0,1,elvitegravir,raltegravir
+IN,INSTI,92,E,V,E92V,,,primary,1,0,0,1,,0,E,1,1.0,0.081967213114754,1,1,A92D,,,,
+IN,INSTI,95,Q,K,Q95K,,,accessory,1,0,0,1,,0,Q,1,6.0,0.4918032786885246,1,1,D95A,,,,
+IN,INSTI,97,T,A,T97A,minor,0,primary,1,1,1,2,cabotegravir; elvitegravir; raltegravir,3,T,1,111.0,9.098360655737704,1,1,A97B,0,0,,cabotegravir; elvitegravir; raltegravir
+IN,INSTI,118,G,R,G118R,major for some drugs,1,primary,1,1,0,2,bictegravir; cabotegravir; dolutegravir; elvitegravir; raltegravir,5,G,1,0.0,0.0,1,0,,0,4,cabotegravir; dolutegravir; elvitegravir; raltegravir,bictegravir
+IN,INSTI,121,F,C,F121C,,,primary,1,0,0,1,,0,F,1,0.0,0.0,1,0,,,,,
+IN,INSTI,121,F,Y,F121Y,major,1,primary,1,1,0,2,elvitegravir; raltegravir,2,F,1,3.0,0.2459016393442623,1,1,B121A,1,2,elvitegravir; raltegravir,
+IN,INSTI,122,T,N,T122N,,,accessory,1,0,0,1,,0,T,1,0.0,0.0,1,1,C122A,,,,
+IN,INSTI,138,E,A,E138A,minor,0,accessory,1,1,0,2,bictegravir; cabotegravir; dolutegravir; elvitegravir; raltegravir,5,E,1,21.0,1.721311475409836,1,1,D138B,0,0,,bictegravir; cabotegravir; dolutegravir; elvitegravir; raltegravir
+IN,INSTI,138,E,D,E138D,,,unclassified,0,0,1,0,,0,E,1,27.0,2.2131147540983607,1,1,D138C,,,,
+IN,INSTI,138,E,K,E138K,minor,0,accessory,1,1,1,2,bictegravir; cabotegravir; dolutegravir; elvitegravir; raltegravir,5,E,1,40.0,3.278688524590164,1,1,D138A,0,0,,bictegravir; cabotegravir; dolutegravir; elvitegravir; raltegravir
+IN,INSTI,138,E,T,E138T,minor,0,accessory,1,1,1,2,bictegravir; cabotegravir; dolutegravir,3,E,1,1.0,0.081967213114754,1,1,D138A,0,0,,bictegravir; cabotegravir; dolutegravir
+IN,INSTI,140,G,A,G140A,minor,0,primary,1,1,0,2,bictegravir; cabotegravir; dolutegravir; elvitegravir; raltegravir,5,G,1,14.0,1.147540983606557,1,1,C140A,0,0,,bictegravir; cabotegravir; dolutegravir; elvitegravir; raltegravir
+IN,INSTI,140,G,C,G140C,minor,0,primary,1,1,0,2,bictegravir; cabotegravir; dolutegravir; elvitegravir; raltegravir,5,G,1,7.0,0.5737704918032787,1,1,C140B,0,0,,bictegravir; cabotegravir; dolutegravir; elvitegravir; raltegravir
+IN,INSTI,140,G,R,G140R,major for some drugs,1,accessory,1,1,0,2,bictegravir; cabotegravir; dolutegravir,3,G,1,0.0,0.0,1,1,C140A,0,2,cabotegravir; dolutegravir,bictegravir
+IN,INSTI,140,G,S,G140S,minor,0,primary,1,1,1,2,bictegravir; cabotegravir; dolutegravir; elvitegravir; raltegravir,5,G,1,243.0,19.918032786885245,1,1,C140D,0,0,,bictegravir; cabotegravir; dolutegravir; elvitegravir; raltegravir
+IN,INSTI,143,Y,A,Y143A,,,primary,1,0,0,1,,0,Y,1,1.0,0.081967213114754,1,1,D143B,,,,
+IN,INSTI,143,Y,C,Y143C,major,1,primary,1,1,1,2,raltegravir,1,Y,1,29.0,2.377049180327869,1,1,D143A,1,1,raltegravir,
+IN,INSTI,143,Y,G,Y143G,,,primary,1,0,0,1,,0,Y,1,5.0,0.4098360655737705,1,1,D143B,,,,
+IN,INSTI,143,Y,H,Y143H,major,1,primary,1,1,0,2,raltegravir,1,Y,1,6.0,0.4918032786885246,1,1,D143B,1,1,raltegravir,
+IN,INSTI,143,Y,K,Y143K,,,primary,1,0,0,1,,0,Y,1,3.0,0.2459016393442623,1,1,D143B,,,,
+IN,INSTI,143,Y,R,Y143R,major,1,primary,1,1,1,2,raltegravir,1,Y,1,67.0,5.491803278688525,1,1,D143C,1,1,raltegravir,
+IN,INSTI,143,Y,S,Y143S,,,primary,1,0,0,1,,0,Y,1,6.0,0.4918032786885246,1,1,D143B,,,,
+IN,INSTI,145,P,S,P145S,,,primary,1,0,0,1,,0,P,1,0.0,0.0,1,0,,,,,
+IN,INSTI,146,Q,L,Q146L,,,primary,1,0,0,1,,0,Q,1,0.0,0.0,1,0,,,,,
+IN,INSTI,146,Q,P,Q146P,,,primary,1,0,0,1,,0,Q,1,0.0,0.0,1,0,,,,,
+IN,INSTI,147,S,G,S147G,major for some drugs,1,primary,1,1,0,2,dolutegravir; elvitegravir,2,S,1,16.0,1.3114754098360657,1,1,B147A,0,1,elvitegravir,dolutegravir
+IN,INSTI,148,Q,H,Q148H,major for some drugs,1,primary,1,1,1,2,bictegravir; cabotegravir; dolutegravir; elvitegravir; raltegravir,5,Q,1,227.0,18.60655737704918,1,1,D148B,0,4,cabotegravir; dolutegravir; elvitegravir; raltegravir,bictegravir
+IN,INSTI,148,Q,K,Q148K,major for some drugs,1,primary,1,1,0,2,bictegravir; cabotegravir; dolutegravir; elvitegravir; raltegravir,5,Q,1,6.0,0.4918032786885246,1,1,D148A,0,4,cabotegravir; dolutegravir; elvitegravir; raltegravir,bictegravir
+IN,INSTI,148,Q,N,Q148N,,,accessory,1,0,0,1,,0,Q,1,2.0,0.1639344262295081,1,1,D148A,,,,
+IN,INSTI,148,Q,R,Q148R,major for some drugs,1,primary,1,1,1,2,bictegravir; cabotegravir; dolutegravir; elvitegravir; raltegravir,5,Q,1,62.0,5.081967213114754,1,1,D148C,0,4,cabotegravir; dolutegravir; elvitegravir; raltegravir,bictegravir
+IN,INSTI,151,V,A,V151A,,,primary,1,0,0,1,,0,V,1,0.0,0.0,1,1,A151B,,,,
+IN,INSTI,151,V,I,V151I,,,accessory,0,0,1,0,,0,V,1,120.0,9.836065573770492,1,1,A151B,,,,
+IN,INSTI,151,V,L,V151L,,,primary,1,0,0,1,,0,V,1,0.0,0.0,1,0,,,,,
+IN,INSTI,153,S,F,S153F,minor,0,primary,1,1,0,2,bictegravir; cabotegravir; dolutegravir,3,S,1,0.0,0.0,1,0,,0,0,,bictegravir; cabotegravir; dolutegravir
+IN,INSTI,153,S,Y,S153Y,minor,0,primary,1,1,0,2,bictegravir; cabotegravir; dolutegravir,3,S,1,0.0,0.0,1,1,A153D,0,0,,bictegravir; cabotegravir; dolutegravir
+IN,INSTI,155,N,H,N155H,major for some drugs,1,primary,1,1,1,2,cabotegravir; dolutegravir; elvitegravir; raltegravir,4,N,1,242.0,19.83606557377049,1,1,A155C,0,3,cabotegravir; elvitegravir; raltegravir,dolutegravir
+IN,INSTI,155,N,S,N155S,,,primary,1,0,0,1,,0,N,1,0.0,0.0,1,0,,,,,
+IN,INSTI,155,N,T,N155T,,,primary,1,0,0,1,,0,N,1,0.0,0.0,1,0,,,,,
+IN,INSTI,157,E,Q,E157Q,,,accessory,1,0,0,1,,0,E,1,79.0,6.475409836065574,1,1,B157A,,,,
+IN,INSTI,163,G,K,G163K,,,accessory,1,0,1,1,,0,G,1,15.0,1.2295081967213115,1,1,A163C,,,,
+IN,INSTI,163,G,R,G163R,,,accessory,1,0,1,1,,0,G,1,32.0,2.622950819672131,1,1,A163D,,,,
+IN,INSTI,230,S,R,S230R,,,accessory,1,0,0,1,,0,S,1,28.0,2.295081967213114,1,1,D230C,,,,
+IN,INSTI,232,D,N,D232N,,,accessory,1,0,0,1,,0,D,1,40.0,3.278688524590164,1,1,C232D,,,,
+IN,INSTI,263,R,K,R263K,major,1,primary,1,1,0,2,bictegravir; cabotegravir; dolutegravir; elvitegravir; raltegravir,5,R,1,2.0,0.1639344262295081,1,1,A263B,1,5,bictegravir; cabotegravir; dolutegravir; elvitegravir; raltegravir,
+PR,PI,10,L,F,L10F,minor,0,accessory,1,1,0,2,atazanavir; fosamprenavir; lopinavir; nelfinavir,4,L,1,417.0,7.302977232924693,1,1,D10B,0,0,,atazanavir; fosamprenavir; lopinavir; nelfinavir
+PR,PI,10,L,I,L10I,minor,0,accessory,0,1,0,1,fosamprenavir; indinavir; lopinavir; nelfinavir; saquinavir,5,L,1,1884.0,32.99474605954466,1,1,D10C,0,0,,fosamprenavir; indinavir; lopinavir; nelfinavir; saquinavir
+PR,PI,10,L,R,L10R,minor,0,accessory,0,1,0,1,fosamprenavir; indinavir; lopinavir; saquinavir,4,L,1,35.0,0.6129597197898424,1,1,D10B,0,0,,fosamprenavir; indinavir; lopinavir; saquinavir
+PR,PI,10,L,V,L10V,minor,0,accessory,0,1,0,1,fosamprenavir; indinavir; lopinavir; saquinavir; tipranavir,5,L,1,356.0,6.234676007005254,1,1,D10A,0,0,,fosamprenavir; indinavir; lopinavir; saquinavir; tipranavir
+PR,PI,11,V,I,V11I,minor,0,accessory,0,1,0,1,darunavir,1,V,1,111.0,1.9439579684763573,1,1,D11A,0,0,,darunavir
+PR,PI,20,K,M,K20M,minor,0,accessory,0,1,0,1,indinavir; lopinavir,2,K,1,104.0,1.8213660245183887,1,1,D20B,0,0,,indinavir; lopinavir
+PR,PI,20,K,R,K20R,minor,0,accessory,0,1,0,1,indinavir; lopinavir,2,K,1,630.0,11.033274956217165,1,1,D20C,0,0,,indinavir; lopinavir
+PR,PI,20,K,T,K20T,minor,0,accessory,1,1,0,2,atazanavir,1,K,1,160.0,2.8021015761821366,1,1,D20A,0,0,,atazanavir
+PR,PI,23,L,I,L23I,,,primary,1,0,0,1,,0,L,1,55.0,0.9632224168126094,1,1,C23B,,,,
+PR,PI,24,L,F,L24F,,,unclassified,1,0,0,1,,0,L,1,26.0,0.4553415061295972,1,1,A24C,,,,
+PR,PI,24,L,I,L24I,minor,0,primary,1,1,0,2,atazanavir; indinavir; lopinavir; saquinavir,4,L,1,338.0,5.919439579684764,1,1,A24D,0,0,,atazanavir; indinavir; lopinavir; saquinavir
+PR,PI,24,L,M,L24M,,,unclassified,1,0,0,1,,0,L,1,13.0,0.2276707530647986,1,1,A24D,,,,
+PR,PI,30,D,N,D30N,major,1,primary,1,1,1,2,nelfinavir,1,D,1,414.0,7.250437828371278,1,1,B30D,1,1,nelfinavir,
+PR,PI,32,V,I,V32I,major for some drugs,1,primary,1,1,1,2,atazanavir; darunavir; fosamprenavir; indinavir; lopinavir,5,V,1,278.0,4.868651488616463,1,1,C32D,0,2,atazanavir; lopinavir,darunavir; fosamprenavir; indinavir
+PR,PI,33,L,F,L33F,minor,0,accessory,1,1,0,2,atazanavir; darunavir; lopinavir; tipranavir,4,L,1,500.0,8.756567425569177,1,1,A33B,0,0,,atazanavir; darunavir; lopinavir; tipranavir
+PR,PI,36,M,I,M36I,minor,0,accessory,0,1,0,1,indinavir; nelfinavir; tipranavir,3,M,1,1641.0,28.73905429071804,1,1,D36A,0,0,,indinavir; nelfinavir; tipranavir
+PR,PI,36,M,L,M36L,minor,0,unclassified,0,1,0,1,tipranavir,1,M,1,95.0,1.6637478108581436,1,1,D36B,0,0,,tipranavir
+PR,PI,36,M,V,M36V,minor,0,unclassified,0,1,0,1,tipranavir,1,M,1,105.0,1.838879159369527,1,1,D36C,0,0,,tipranavir
+PR,PI,43,K,T,K43T,minor,0,accessory,1,1,0,2,tipranavir,1,K,1,248.0,4.343257443082312,1,1,C43D,0,0,,tipranavir
+PR,PI,46,M,I,M46I,major for some drugs,1,accessory,1,1,1,2,atazanavir; fosamprenavir; indinavir; lopinavir; nelfinavir,5,M,1,1220.0,21.36602451838879,1,1,C46D,0,1,indinavir,atazanavir; fosamprenavir; lopinavir; nelfinavir
+PR,PI,46,M,L,M46L,major for some drugs,1,accessory,1,1,1,2,atazanavir; fosamprenavir; indinavir; lopinavir; nelfinavir; tipranavir,6,M,1,569.0,9.964973730297723,1,1,C46B,0,1,indinavir,atazanavir; fosamprenavir; lopinavir; nelfinavir; tipranavir
+PR,PI,46,M,V,M46V,,,accessory,1,0,0,1,,0,M,1,17.0,0.297723292469352,1,1,C46A,,,,
+PR,PI,47,I,A,I47A,major,1,primary,1,1,0,2,lopinavir,1,I,1,20.0,0.3502626970227671,1,1,A47B,1,1,lopinavir,
+PR,PI,47,I,V,I47V,major for some drugs,1,primary,1,1,1,2,darunavir; fosamprenavir; lopinavir; tipranavir,4,I,1,205.0,3.5901926444833627,1,1,A47B,0,3,darunavir; lopinavir; tipranavir,fosamprenavir
+PR,PI,48,G,A,G48A,,,unclassified,1,0,0,1,,0,G,1,9.0,0.1576182136602451,1,1,B48A,,,,
+PR,PI,48,G,L,G48L,,,unclassified,1,0,0,1,,0,G,1,6.0,0.1050788091068301,1,1,B48A,,,,
+PR,PI,48,G,M,G48M,,,primary,1,0,0,1,,0,G,1,17.0,0.297723292469352,1,1,B48A,,,,
+PR,PI,48,G,Q,G48Q,,,unclassified,1,0,0,1,,0,G,1,5.0,0.0875656742556917,1,1,B48A,,,,
+PR,PI,48,G,S,G48S,,,unclassified,1,0,0,1,,0,G,1,4.0,0.0700525394045534,1,1,B48A,,,,
+PR,PI,48,G,T,G48T,,,unclassified,1,0,0,1,,0,G,1,4.0,0.0700525394045534,1,1,B48A,,,,
+PR,PI,48,G,V,G48V,major for some drugs,1,primary,1,1,1,2,atazanavir; saquinavir,2,G,1,268.0,4.693520140105079,1,1,B48A,0,1,saquinavir,atazanavir
+PR,PI,50,I,L,I50L,major,1,primary,1,1,0,2,atazanavir,1,I,1,12.0,0.2101576182136602,1,0,,1,1,atazanavir,
+PR,PI,50,I,V,I50V,major,1,primary,1,1,1,2,darunavir; fosamprenavir; lopinavir,3,I,1,90.0,1.5761821366024518,1,1,A50C,1,3,darunavir; fosamprenavir; lopinavir,
+PR,PI,53,F,L,F53L,minor,0,accessory,1,1,0,2,atazanavir; lopinavir,2,F,1,248.0,4.343257443082312,1,1,C53B,0,0,,atazanavir; lopinavir
+PR,PI,53,F,Y,F53Y,minor,0,accessory,0,1,0,1,atazanavir,1,F,1,20.0,0.3502626970227671,1,1,C53D,0,0,,atazanavir
+PR,PI,54,I,A,I54A,minor,0,primary,1,1,0,2,atazanavir; lopinavir; tipranavir,3,I,1,64.0,1.1208406304728546,1,1,C54A,0,0,,atazanavir; lopinavir; tipranavir
+PR,PI,54,I,L,I54L,major for some drugs,1,primary,1,1,1,2,atazanavir; darunavir; fosamprenavir; lopinavir; saquinavir,5,I,1,122.0,2.136602451838879,1,1,C54B,0,2,darunavir; lopinavir,atazanavir; fosamprenavir; saquinavir
+PR,PI,54,I,M,I54M,major for some drugs,1,primary,1,1,1,2,atazanavir; darunavir; fosamprenavir; lopinavir; tipranavir,5,I,1,110.0,1.926444833625219,1,1,C54B,0,2,darunavir; lopinavir,atazanavir; fosamprenavir; tipranavir
+PR,PI,54,I,S,I54S,minor,0,primary,1,1,0,2,atazanavir; lopinavir,2,I,1,36.0,0.6304728546409807,1,1,C54A,0,0,,atazanavir; lopinavir
+PR,PI,54,I,T,I54T,minor,0,primary,1,1,0,2,atazanavir; lopinavir,2,I,1,55.0,0.9632224168126094,1,1,C54A,0,0,,atazanavir; lopinavir
+PR,PI,54,I,V,I54V,major for some drugs,1,primary,1,1,1,2,atazanavir; fosamprenavir; indinavir; lopinavir; saquinavir; tipranavir,6,I,1,1335.0,23.380035026269702,1,1,C54D,0,2,atazanavir; lopinavir,fosamprenavir; indinavir; saquinavir; tipranavir
+PR,PI,58,Q,E,Q58E,major,1,accessory,1,1,0,2,tipranavir,1,Q,1,293.0,5.131348511383537,1,1,B58C,1,1,tipranavir,
+PR,PI,62,I,V,I62V,minor,0,unclassified,0,1,0,1,saquinavir,1,I,1,1837.0,32.171628721541154,1,1,C62D,0,0,,saquinavir
+PR,PI,69,H,K,H69K,minor,0,unclassified,0,1,0,1,tipranavir,1,H,1,132.0,2.3117338003502628,1,1,C69A,0,0,,tipranavir
+PR,PI,69,H,R,H69R,minor,0,unclassified,0,1,0,1,tipranavir,1,H,1,69.0,1.2084063047285465,1,1,C69A,0,0,,tipranavir
+PR,PI,71,A,T,A71T,minor,0,accessory,0,1,0,1,indinavir; lopinavir; nelfinavir; saquinavir,4,A,1,539.0,9.439579684763572,1,1,A71C,0,0,,indinavir; lopinavir; nelfinavir; saquinavir
+PR,PI,71,A,V,A71V,minor,0,accessory,0,1,0,1,indinavir; lopinavir; nelfinavir; saquinavir,4,A,1,1691.0,29.61471103327496,1,1,A71B,0,0,,indinavir; lopinavir; nelfinavir; saquinavir
+PR,PI,73,G,A,G73A,minor,0,accessory,1,1,0,2,atazanavir; indinavir,2,G,1,26.0,0.4553415061295972,1,1,C73A,0,0,,atazanavir; indinavir
+PR,PI,73,G,C,G73C,minor,0,accessory,1,1,0,2,atazanavir,1,G,1,55.0,0.9632224168126094,1,1,C73A,0,0,,atazanavir
+PR,PI,73,G,D,G73D,,,accessory,1,0,0,1,,0,G,1,3.0,0.052539404553415,1,1,C73A,,,,
+PR,PI,73,G,S,G73S,minor,0,accessory,1,1,0,2,atazanavir; fosamprenavir; indinavir; lopinavir; saquinavir,5,G,1,471.0,8.248686514886165,1,1,C73B,0,0,,atazanavir; fosamprenavir; indinavir; lopinavir; saquinavir
+PR,PI,73,G,T,G73T,minor,0,accessory,1,1,0,2,atazanavir,1,G,1,145.0,2.539404553415061,1,1,C73D,0,0,,atazanavir
+PR,PI,73,G,V,G73V,,,accessory,1,0,0,1,,0,G,1,7.0,0.1225919439579684,1,1,C73A,,,,
+PR,PI,74,T,P,T74P,major for some drugs,1,accessory,1,1,0,2,darunavir; tipranavir,2,T,1,85.0,1.48861646234676,1,1,A74C,0,1,tipranavir,darunavir
+PR,PI,76,L,V,L76V,major for some drugs,1,primary,1,1,1,2,darunavir; fosamprenavir; indinavir; lopinavir,4,L,1,193.0,3.3800350262697023,1,1,A76C,0,2,darunavir; lopinavir,fosamprenavir; indinavir
+PR,PI,77,V,I,V77I,minor,0,unclassified,0,1,0,1,indinavir; nelfinavir; saquinavir,3,V,1,1744.0,30.54290718038529,1,1,D77C,0,0,,indinavir; nelfinavir; saquinavir
+PR,PI,82,V,A,V82A,major for some drugs,1,primary,1,1,1,2,atazanavir; fosamprenavir; indinavir; lopinavir; nelfinavir; saquinavir,6,V,1,1373.0,24.04553415061296,1,1,C82B,0,3,atazanavir; indinavir; lopinavir,fosamprenavir; nelfinavir; saquinavir
+PR,PI,82,V,C,V82C,,,accessory,1,0,0,1,,0,V,1,28.0,0.4903677758318739,1,1,C82A,,,,
+PR,PI,82,V,F,V82F,major for some drugs,1,primary,1,1,0,2,atazanavir; fosamprenavir; indinavir; lopinavir; nelfinavir; saquinavir,6,V,1,96.0,1.681260945709282,1,1,C82A,0,2,indinavir; lopinavir,atazanavir; fosamprenavir; nelfinavir; saquinavir
+PR,PI,82,V,L,V82L,major for some drugs,1,accessory,1,1,0,2,atazanavir; tipranavir,2,V,1,20.0,0.3502626970227671,1,1,C82A,0,1,tipranavir,atazanavir
+PR,PI,82,V,M,V82M,minor,0,accessory,1,1,0,2,atazanavir,1,V,1,3.0,0.052539404553415,1,1,C82A,0,0,,atazanavir
+PR,PI,82,V,S,V82S,major for some drugs,1,primary,1,1,0,2,atazanavir; fosamprenavir; lopinavir; nelfinavir; saquinavir,5,V,1,52.0,0.9106830122591943,1,1,C82A,0,1,lopinavir,atazanavir; fosamprenavir; nelfinavir; saquinavir
+PR,PI,82,V,T,V82T,major for some drugs,1,primary,1,1,0,2,atazanavir; fosamprenavir; indinavir; lopinavir; nelfinavir; saquinavir; tipranavir,7,V,1,184.0,3.222416812609457,1,1,C82A,0,3,indinavir; lopinavir; tipranavir,atazanavir; fosamprenavir; nelfinavir; saquinavir
+PR,PI,83,N,D,N83D,major,1,accessory,1,1,0,2,tipranavir,1,N,1,22.0,0.3852889667250437,1,1,B83A,1,1,tipranavir,
+PR,PI,84,I,A,I84A,,,primary,1,0,0,1,,0,I,1,17.0,0.297723292469352,1,0,,,,,
+PR,PI,84,I,C,I84C,,,accessory,1,0,0,1,,0,I,1,11.0,0.1926444833625218,1,0,,,,,
+PR,PI,84,I,V,I84V,major for some drugs,1,primary,1,1,1,2,atazanavir; darunavir; fosamprenavir; indinavir; lopinavir; nelfinavir; saquinavir; tipranavir,8,I,1,759.0,13.292469352014011,1,1,A84B,0,6,atazanavir; darunavir; fosamprenavir; indinavir; lopinavir; tipranavir,nelfinavir; saquinavir
+PR,PI,85,I,V,I85V,minor,0,accessory,0,1,0,1,atazanavir,1,I,1,214.0,3.747810858143608,1,1,B85C,0,0,,atazanavir
+PR,PI,88,N,D,N88D,minor,0,primary,1,1,0,2,nelfinavir,1,N,1,286.0,5.008756567425569,1,1,B88C,0,0,,nelfinavir
+PR,PI,88,N,G,N88G,,,accessory,1,0,0,1,,0,N,1,6.0,0.1050788091068301,1,1,B88A,,,,
+PR,PI,88,N,S,N88S,major for some drugs,1,primary,1,1,0,2,atazanavir; nelfinavir,2,N,1,74.0,1.295971978984238,1,1,B88D,0,1,atazanavir,nelfinavir
+PR,PI,88,N,T,N88T,,,accessory,1,0,0,1,,0,N,1,9.0,0.1576182136602451,1,1,B88A,,,,
+PR,PI,89,L,I,L89I,minor,0,unclassified,0,1,0,1,tipranavir,1,L,1,33.0,0.5779334500875657,1,1,C89B,0,0,,tipranavir
+PR,PI,89,L,M,L89M,minor,0,unclassified,0,1,0,1,tipranavir,1,L,1,80.0,1.4010507880910683,1,1,C89D,0,0,,tipranavir
+PR,PI,89,L,T,L89T,,,accessory,1,0,0,1,,0,L,1,1.0,0.0175131348511383,1,1,C89A,,,,
+PR,PI,89,L,V,L89V,minor,0,accessory,1,1,0,2,darunavir; tipranavir,2,L,1,138.0,2.416812609457093,1,1,C89A,0,0,,darunavir; tipranavir
+PR,PI,90,L,M,L90M,major for some drugs,1,primary,1,1,1,2,atazanavir; fosamprenavir; indinavir; lopinavir; nelfinavir; saquinavir,6,L,1,1795.0,31.436077057793344,1,1,C90B,0,2,nelfinavir; saquinavir,atazanavir; fosamprenavir; indinavir; lopinavir
+RT,NNRTI,90,V,I,V90I,minor,0,accessory,1,1,0,2,etravirine,1,V,1,1068.0,5.564238824632698,1,1,D90C,0,0,,etravirine
+RT,NNRTI,98,A,G,A98G,minor,0,primary,1,1,0,2,doravirine; etravirine,2,A,1,1210.0,6.30405335000521,1,1,B98C,0,0,,doravirine; etravirine
+RT,NNRTI,100,L,I,L100I,major,1,accessory,1,1,1,2,efavirenz; etravirine; nevirapine; rilpivirine,4,L,1,1048.0,5.460039595706991,1,1,C100B,1,4,efavirenz; etravirine; nevirapine; rilpivirine,
+RT,NNRTI,100,L,V,L100V,,,accessory,1,0,0,1,,0,L,1,23.0,0.1198291132645618,1,1,C100D,,,,
+RT,NNRTI,101,K,E,K101E,major for some drugs,1,primary,1,1,0,2,etravirine; rilpivirine,2,K,1,1187.0,6.184224236740648,1,1,C101A,0,1,rilpivirine,etravirine
+RT,NNRTI,101,K,H,K101H,minor,0,accessory,1,1,0,2,etravirine,1,K,1,231.0,1.2035010940919038,1,1,C101A,0,0,,etravirine
+RT,NNRTI,101,K,P,K101P,major,1,primary,1,1,1,2,efavirenz; etravirine; nevirapine; rilpivirine,4,K,1,288.0,1.5004688965301656,1,1,C101D,1,4,efavirenz; etravirine; nevirapine; rilpivirine,
+RT,NNRTI,103,K,H,K103H,,,primary,1,0,0,1,,0,K,1,17.0,0.08856934458685,1,1,C103A,,,,
+RT,NNRTI,103,K,N,K103N,major,1,primary,1,1,1,2,efavirenz; nevirapine,2,K,1,7169.0,37.350213608419295,1,1,C103B,1,2,efavirenz; nevirapine,
+RT,NNRTI,103,K,S,K103S,major,1,primary,1,1,1,2,efavirenz; nevirapine,2,K,1,445.0,2.318432843596957,1,1,C103D,1,2,efavirenz; nevirapine,
+RT,NNRTI,103,K,T,K103T,,,primary,1,0,1,1,,0,K,1,27.0,0.140668959049703,1,1,C103B,,,,
+RT,NNRTI,106,V,A,V106A,major,1,primary,1,1,1,2,doravirine; nevirapine,2,V,1,285.0,1.4848390121913098,1,1,D106B,1,2,doravirine; nevirapine,
+RT,NNRTI,106,V,I,V106I,minor,0,accessory,1,1,0,2,doravirine; etravirine,2,V,1,832.0,4.334687923309367,1,1,D106C,0,0,,doravirine; etravirine
+RT,NNRTI,106,V,L,V106L,,,accessory,1,0,0,1,,0,V,1,26.0,0.1354589976034177,1,1,D106C,,,,
+RT,NNRTI,106,V,M,V106M,major for some drugs,1,primary,1,1,1,2,doravirine; efavirenz; nevirapine,3,V,1,164.0,0.8544336771907888,1,1,D106A,0,2,efavirenz; nevirapine,doravirine
+RT,NNRTI,106,V,T,V106T,minor,0,unclassified,0,1,0,1,doravirine,1,V,1,3.0,0.0156298843388558,1,1,D106C,0,0,,doravirine
+RT,NNRTI,108,V,I,V108I,major,1,primary,1,1,0,2,efavirenz; nevirapine,2,V,1,1726.0,8.992393456288424,1,1,B108C,1,2,efavirenz; nevirapine,
+RT,NNRTI,138,E,A,E138A,major for some drugs,1,primary,1,1,1,2,etravirine; rilpivirine,2,E,1,510.0,2.657080337605502,1,1,C138B,0,1,rilpivirine,etravirine
+RT,NNRTI,138,E,G,E138G,major for some drugs,1,primary,1,1,1,2,etravirine; rilpivirine,2,E,1,112.0,0.5835156819839533,1,1,C138B,0,1,rilpivirine,etravirine
+RT,NNRTI,138,E,K,E138K,major for some drugs,1,primary,1,1,1,2,etravirine; rilpivirine,2,E,1,82.0,0.4272168385953944,1,1,C138A,0,1,rilpivirine,etravirine
+RT,NNRTI,138,E,Q,E138Q,major for some drugs,1,primary,1,1,0,2,etravirine; rilpivirine,2,E,1,149.0,0.7762842554965094,1,1,C138D,0,1,rilpivirine,etravirine
+RT,NNRTI,138,E,R,E138R,major,1,primary,1,1,1,2,rilpivirine,1,E,1,4.0,0.0208398457851411,1,1,C138A,1,1,rilpivirine,
+RT,NNRTI,179,V,D,V179D,minor,0,primary,1,1,0,2,etravirine,1,V,1,411.0,2.141294154423257,1,1,B179C,0,0,,etravirine
+RT,NNRTI,179,V,E,V179E,,,accessory,1,0,0,1,,0,V,1,234.0,1.2191309784307596,1,0,,,,,
+RT,NNRTI,179,V,F,V179F,minor,0,accessory,1,1,1,2,etravirine,1,V,1,57.0,0.2969678024382619,1,1,B179A,0,0,,etravirine
+RT,NNRTI,179,V,L,V179L,major,1,accessory,1,1,1,2,rilpivirine,1,V,1,43.0,0.2240283421902678,1,1,B179A,1,1,rilpivirine,
+RT,NNRTI,179,V,T,V179T,minor,0,accessory,0,1,1,1,etravirine,1,V,1,81.0,0.4220068771491091,1,1,B179A,0,0,,etravirine
+RT,NNRTI,181,Y,C,Y181C,major,1,primary,1,1,1,2,efavirenz; etravirine; nevirapine; rilpivirine,4,Y,1,3013.0,15.6976138376576,1,1,D181A,1,4,efavirenz; etravirine; nevirapine; rilpivirine,
+RT,NNRTI,181,Y,F,Y181F,,,accessory,1,0,0,1,,0,Y,1,15.0,0.0781494216942794,1,1,D181B,,,,
+RT,NNRTI,181,Y,G,Y181G,,,accessory,1,0,1,1,,0,Y,1,3.0,0.0156298843388558,1,1,D181A,,,,
+RT,NNRTI,181,Y,I,Y181I,major,1,primary,1,1,0,2,efavirenz; etravirine; nevirapine; rilpivirine,4,Y,1,136.0,0.7085547566948005,1,1,D181B,1,4,efavirenz; etravirine; nevirapine; rilpivirine,
+RT,NNRTI,181,Y,S,Y181S,,,primary,1,0,0,1,,0,Y,1,12.0,0.0625195373554235,1,1,D181B,,,,
+RT,NNRTI,181,Y,V,Y181V,major,1,primary,1,1,0,2,etravirine; rilpivirine,2,Y,1,78.0,0.4063769928102532,1,1,D181C,1,2,etravirine; rilpivirine,
+RT,NNRTI,188,Y,C,Y188C,major,1,primary,1,1,0,2,nevirapine,1,Y,1,39.0,0.2031884964051266,1,1,D188C,1,1,nevirapine,
+RT,NNRTI,188,Y,F,Y188F,,,accessory,1,0,0,1,,0,Y,1,30.0,0.1562988433885589,1,1,D188A,,,,
+RT,NNRTI,188,Y,H,Y188H,major,1,primary,1,1,0,2,nevirapine,1,Y,1,72.0,0.3751172241325414,1,1,D188A,1,1,nevirapine,
+RT,NNRTI,188,Y,L,Y188L,major,1,primary,1,1,1,2,doravirine; efavirenz; nevirapine; rilpivirine,4,Y,1,965.0,5.027612795665312,1,1,D188B,1,4,doravirine; efavirenz; nevirapine; rilpivirine,
+RT,NNRTI,190,G,A,G190A,major for some drugs,1,primary,1,1,1,2,efavirenz; etravirine; nevirapine,3,G,1,2628.0,13.691778680837762,1,1,D190B,0,2,efavirenz; nevirapine,etravirine
+RT,NNRTI,190,G,C,G190C,,,primary,1,0,1,1,,0,G,1,31.0,0.1615088048348442,1,1,D190C,,,,
+RT,NNRTI,190,G,E,G190E,minor,0,primary,1,1,1,2,doravirine,1,G,1,89.0,0.4636865687193914,1,1,D190A,0,0,,doravirine
+RT,NNRTI,190,G,Q,G190Q,,,primary,1,0,1,1,,0,G,1,72.0,0.3751172241325414,1,1,D190A,,,,
+RT,NNRTI,190,G,S,G190S,major for some drugs,1,primary,1,1,1,2,efavirenz; etravirine,2,G,1,575.0,2.995727831614046,1,1,D190C,0,1,efavirenz,etravirine
+RT,NNRTI,190,G,T,G190T,,,primary,1,0,1,1,,0,G,1,12.0,0.0625195373554235,1,1,D190C,,,,
+RT,NNRTI,190,G,V,G190V,,,primary,1,0,1,1,,0,G,1,6.0,0.0312597686777117,1,1,D190C,,,,
+RT,NNRTI,221,H,Y,H221Y,major,1,accessory,1,1,0,2,rilpivirine,1,H,1,1103.0,5.746587475252683,1,1,C221D,1,1,rilpivirine,
+RT,NNRTI,225,P,H,P225H,major for some drugs,1,accessory,1,1,1,2,doravirine; efavirenz,2,P,1,1000.0,5.2099614462852974,1,1,D225A,0,1,efavirenz,doravirine
+RT,NNRTI,227,F,C,F227C,major,1,accessory,1,1,0,2,doravirine; rilpivirine,2,,0,,,0,0,,1,2,doravirine; rilpivirine,
+RT,NNRTI,227,F,I,F227I,minor,0,accessory,1,1,0,2,doravirine,1,,0,,,0,0,,0,0,,doravirine
+RT,NNRTI,227,F,L,F227L,major,1,accessory,1,1,0,2,doravirine,1,,0,,,0,0,,1,1,doravirine,
+RT,NNRTI,227,F,R,F227R,minor,0,unclassified,0,1,0,1,doravirine,1,,0,,,0,0,,0,0,,doravirine
+RT,NNRTI,227,F,V,F227V,minor,0,accessory,1,1,0,2,doravirine,1,,0,,,0,0,,0,0,,doravirine
+RT,NNRTI,227,F,Y,F227Y,,,accessory,1,0,0,1,,0,,0,,,0,0,,,,,
+RT,NNRTI,230,M,I,M230I,major,1,primary,1,1,0,2,rilpivirine,1,,0,,,0,0,,1,1,rilpivirine,
+RT,NNRTI,230,M,L,M230L,major for some drugs,1,primary,1,1,0,2,doravirine; efavirenz; etravirine; nevirapine; rilpivirine,5,,0,,,0,0,,0,4,doravirine; efavirenz; nevirapine; rilpivirine,etravirine
+RT,NNRTI,234,L,I,L234I,minor,0,accessory,1,1,0,2,doravirine,1,,0,,,0,0,,0,0,,doravirine
+RT,NNRTI,236,P,L,P236L,,,accessory,1,0,0,1,,0,,0,,,0,0,,,,,
+RT,NNRTI,238,K,N,K238N,,,accessory,1,0,0,1,,0,,0,,,0,0,,,,,
+RT,NNRTI,238,K,T,K238T,,,primary,1,0,0,1,,0,,0,,,0,0,,,,,
+RT,NNRTI,318,Y,F,Y318F,major,1,primary,1,1,0,2,doravirine,1,,0,,,0,0,,1,1,doravirine,
+RT,NNRTI,348,N,I,N348I,,,primary,1,0,0,1,,0,,0,,,0,0,,,,,
+RT,NRTI,41,M,L,M41L,major,1,primary,1,1,1,2,69 insertion complex; TAMs; stavudine; zidovudine,4,M,1,7681.0,40.01771386891737,1,1,D41C,1,4,69 insertion complex; TAMs; stavudine; zidovudine,
+RT,NRTI,62,A,V,A62V,major,1,accessory,1,1,0,2,151 complex; 69 insertion complex,2,A,1,944.0,4.9182036052933205,1,1,B62D,1,2,151 complex; 69 insertion complex,
+RT,NRTI,65,K,E,K65E,major,1,accessory,1,1,0,2,abacavir; didanosine; emtricitabine/lamivudine; stavudine; tenofovir,5,K,1,24.0,0.1250390747108471,1,1,B65A,1,5,abacavir; didanosine; emtricitabine/lamivudine; stavudine; tenofovir,
+RT,NRTI,65,K,N,K65N,major,1,primary,1,1,0,2,abacavir; didanosine; emtricitabine/lamivudine; stavudine; tenofovir,5,K,1,12.0,0.0625195373554235,1,1,B65D,1,5,abacavir; didanosine; emtricitabine/lamivudine; stavudine; tenofovir,
+RT,NRTI,65,K,R,K65R,major,1,primary,1,1,1,2,abacavir; didanosine; emtricitabine/lamivudine; stavudine; tenofovir,5,K,1,582.0,3.0321975617380432,1,1,B65C,1,5,abacavir; didanosine; emtricitabine/lamivudine; stavudine; tenofovir,
+RT,NRTI,67,D,E,D67E,,,accessory,1,0,0,1,,0,D,1,112.0,0.5835156819839533,1,1,A67B,,,,
+RT,NRTI,67,D,G,D67G,,,accessory,1,0,1,1,,0,D,1,550.0,2.8654787954569136,1,1,A67C,,,,
+RT,NRTI,67,D,H,D67H,,,unclassified,1,0,1,1,,0,D,1,47.0,0.244868187975409,1,1,A67C,,,,
+RT,NRTI,67,D,N,D67N,major,1,accessory,1,1,1,2,stavudine; zidovudine,2,D,1,6284.0,32.73939772845681,1,1,A67D,1,2,stavudine; zidovudine,
+RT,NRTI,67,D,S,D67S,,,unclassified,1,0,1,1,,0,D,1,57.0,0.2969678024382619,1,1,A67C,,,,
+RT,NRTI,67,D,T,D67T,,,unclassified,1,0,1,1,,0,D,1,47.0,0.244868187975409,1,1,A67C,,,,
+RT,NRTI,69,T,D,T69D,,,accessory,1,0,1,1,,0,T,1,1500.0,7.814942169427947,1,1,B69C,,,,
+RT,NRTI,69,T,G,T69G,,,accessory,1,0,0,1,,0,T,1,51.0,0.2657080337605502,1,0,,,,,
+RT,NRTI,70,K,E,K70E,major,1,accessory,1,1,0,2,tenofovir,1,K,1,89.0,0.4636865687193914,1,1,C70B,1,1,tenofovir,
+RT,NRTI,70,K,G,K70G,,,accessory,1,0,0,1,,0,K,1,90.0,0.4688965301656768,1,1,C70A,,,,
+RT,NRTI,70,K,N,K70N,,,accessory,1,0,0,1,,0,K,1,48.0,0.2500781494216942,1,1,C70B,,,,
+RT,NRTI,70,K,Q,K70Q,,,accessory,1,0,0,1,,0,K,1,50.0,0.2604980723142648,1,1,C70B,,,,
+RT,NRTI,70,K,R,K70R,major,1,primary,1,1,1,2,69 insertion complex; TAMs; stavudine; zidovudine,4,K,1,3843.0,20.0218818380744,1,1,C70D,1,4,69 insertion complex; TAMs; stavudine; zidovudine,
+RT,NRTI,70,K,S,K70S,,,accessory,1,0,0,1,,0,K,1,34.0,0.1771386891737001,1,1,C70A,,,,
+RT,NRTI,70,K,T,K70T,,,accessory,1,0,0,1,,0,K,1,79.0,0.4115869542565385,1,1,C70B,,,,
+RT,NRTI,74,L,I,L74I,,,primary,1,0,1,1,,0,L,1,1137.0,5.923726164426383,1,1,D74C,,,,
+RT,NRTI,74,L,V,L74V,major,1,primary,1,1,1,2,abacavir; didanosine,2,L,1,2012.0,10.48244242992602,1,1,D74B,1,2,abacavir; didanosine,
+RT,NRTI,75,V,A,V75A,,,accessory,1,0,0,1,,0,V,1,124.0,0.6460352193393769,1,1,A75B,,,,
+RT,NRTI,75,V,I,V75I,major,1,accessory,1,1,0,2,151 complex,1,V,1,548.0,2.855058872564343,1,1,A75C,1,1,151 complex,
+RT,NRTI,75,V,M,V75M,,,accessory,1,0,1,1,,0,V,1,1001.0,5.215171407731583,1,1,A75D,,,,
+RT,NRTI,75,V,S,V75S,,,accessory,1,0,0,1,,0,V,1,70.0,0.3646973012399708,1,1,A75B,,,,
+RT,NRTI,75,V,T,V75T,,,accessory,1,0,0,1,,0,V,1,291.0,1.5160987808690216,1,1,A75B,,,,
+RT,NRTI,77,F,L,F77L,major,1,accessory,1,1,0,2,151 complex,1,F,1,530.0,2.761279566531208,1,1,C77D,1,1,151 complex,
+RT,NRTI,115,Y,F,Y115F,major,1,primary,1,1,1,2,abacavir,1,Y,1,419.0,2.18297384599354,1,1,D115A,1,1,abacavir,
+RT,NRTI,116,F,Y,F116Y,major,1,primary,1,1,1,2,151 complex,1,F,1,465.0,2.4226320725226635,1,1,B116C,1,1,151 complex,
+RT,NRTI,151,Q,L,Q151L,,,accessory,1,0,0,1,,0,Q,1,17.0,0.08856934458685,1,1,D151B,,,,
+RT,NRTI,151,Q,M,Q151M,major,1,primary,1,1,1,2,151 complex,1,Q,1,567.0,2.9540481400437635,1,1,D151C,1,1,151 complex,
+RT,NRTI,184,M,I,M184I,major,1,primary,1,1,1,2,emtricitabine/lamivudine,1,V,0,278.0,1.4483692820673126,1,1,B184D,1,1,emtricitabine/lamivudine,
+RT,NRTI,184,M,V,M184V,major,1,primary,1,1,1,2,abacavir; emtricitabine/lamivudine,2,V,0,10518.0,54.79837449202876,1,1,B184C,1,2,abacavir; emtricitabine/lamivudine,
+RT,NRTI,210,L,W,L210W,major,1,primary,1,1,1,2,69 insertion complex; TAMs; stavudine; zidovudine,4,L,1,5245.0,27.326247785766384,1,1,A210D,1,4,69 insertion complex; TAMs; stavudine; zidovudine,
+RT,NRTI,215,T,A,T215A,,,unclassified,1,0,0,1,,0,T,1,27.0,0.140668959049703,1,1,D215A,,,,
+RT,NRTI,215,T,C,T215C,,,accessory,1,0,0,1,,0,T,1,137.0,0.7137647181410858,1,1,D215A,,,,
+RT,NRTI,215,T,D,T215D,,,accessory,1,0,0,1,,0,T,1,120.0,0.6251953735542357,1,1,D215A,,,,
+RT,NRTI,215,T,E,T215E,,,accessory,1,0,0,1,,0,T,1,27.0,0.140668959049703,1,1,D215A,,,,
+RT,NRTI,215,T,F,T215F,major,1,primary,1,1,1,2,69 insertion complex; TAMs; stavudine; zidovudine,4,T,1,2076.0,10.815879962488278,1,1,D215B,1,4,69 insertion complex; TAMs; stavudine; zidovudine,
+RT,NRTI,215,T,I,T215I,,,accessory,1,0,1,1,,0,T,1,257.0,1.3389600916953217,1,1,D215B,,,,
+RT,NRTI,215,T,L,T215L,,,unclassified,1,0,0,1,,0,T,1,36.0,0.1875586120662707,1,1,D215A,,,,
+RT,NRTI,215,T,N,T215N,,,unclassified,1,0,0,1,,0,T,1,47.0,0.244868187975409,1,1,D215A,,,,
+RT,NRTI,215,T,S,T215S,,,accessory,1,0,0,1,,0,T,1,244.0,1.2712305928936125,1,1,D215A,,,,
+RT,NRTI,215,T,V,T215V,,,accessory,1,0,1,1,,0,T,1,198.0,1.031572366364489,1,1,D215B,,,,
+RT,NRTI,215,T,Y,T215Y,major,1,primary,1,1,1,2,69 insertion complex; TAMs; stavudine; zidovudine,4,T,1,7089.0,36.93341669271648,1,1,D215C,1,4,69 insertion complex; TAMs; stavudine; zidovudine,
+RT,NRTI,219,K,E,K219E,major,1,primary,1,1,1,2,69 insertion complex; TAMs; stavudine; zidovudine,4,K,1,1432.0,7.460664791080546,1,1,C219A,1,4,69 insertion complex; TAMs; stavudine; zidovudine,
+RT,NRTI,219,K,N,K219N,,,accessory,1,0,0,1,,0,K,1,936.0,4.876523913723038,1,1,C219B,,,,
+RT,NRTI,219,K,Q,K219Q,major,1,primary,1,1,0,2,69 insertion complex; TAMs; stavudine; zidovudine,4,K,1,2424.0,12.62894654579556,1,1,C219D,1,4,69 insertion complex; TAMs; stavudine; zidovudine,
+RT,NRTI,219,K,R,K219R,,,accessory,1,0,0,1,,0,K,1,637.0,3.3187454412837347,1,1,C219B,,,,
+RT,NRTI,219,K,W,K219W,,,unclassified,1,0,1,1,,0,K,1,52.0,0.2709179952068354,1,1,C219A,,,,
